@@ -1,9 +1,21 @@
 
-# Hi, I'm Tugsah 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C8C,100:7040A2&height=220&section=header&text=Hi%2C%20I'm%20Tugsah&fontSize=50&fontColor=FFFFFF&fontAlignY=35&desc=AI%20Trainer%20%7C%20LLM%20Evaluator%20%7C%20AI%20Developer&descSize=20&descAlignY=57" alt="Welcome to Tugsah's GitHub portfolio" width="100%"/>
+</p>
+
+# Hi, I'm Tugsah
 
 ### AI Trainer | LLM Evaluator | AI Application Developer
 
-*Building intelligent, accessible and human-centered digital solutions.*
+<p align="center">
+  <i>Building intelligent, accessible and human-centered digital solutions.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=purplecloudtr&label=Profile%20Views&color=7040A2&style=flat-square" alt="Profile views counter"/>
+</p>
+
+---
 
 ## About Me
 
@@ -11,65 +23,128 @@ I work on AI training, multilingual LLM evaluation, response quality assessment,
 
 I develop AI-powered applications, intelligent agents, automation workflows, and accessible web solutions.
 
-I am currently studying AI-Assisted Coding at Anadolu University.
+I am currently studying AI-Assisted Coding at Anadolu University and expanding my knowledge of LLM engineering, RAG, and agentic AI.
 
-## Areas of Expertise & Interest
+My goal is to create intelligent technologies that are useful, inclusive, and accessible to everyone.
 
-- AI Training & LLM Evaluation
+## AI & Professional Experience
+
+- AI Training and LLM Evaluation
 - Multilingual AI Quality Assessment
+- Response Rating and Quality Assurance
 - Prompt Engineering
 - AI Agent Development
-- RAG & LLM Engineering
 - Workflow Automation
 - Accessible Web Development
-- Digital Accessibility & UX Research
-- WCAG 2.2 & Screen Reader Testing
+- Digital Accessibility and UX Research
 
-## Languages & Tools
+## Languages & Technologies
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,ts,html,css,react,nextjs,git,github,docker,supabase,vscode&perline=6" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Next.js, Git, GitHub, Docker, Supabase and Visual Studio Code"/>
+</p>
+
+## AI Platforms & Automation Tools
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-123C8C?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ## Featured Projects
 
-### Accessible Real Estate
-An accessible housing search platform focused on inclusive design and screen reader compatibility.
-
 ### Product Information Navigator
-An AI-powered tool designed to make online product information more accessible.
+
+An AI-powered tool designed to make online product information more accessible to screen reader users.
+
+Focus: AI agents, digital accessibility, e-commerce and inclusive design.
+
+### Accessible Real Estate
+
+An accessible housing search platform focused on screen reader compatibility and inclusive web development.
+
+Focus: Next.js, accessibility testing and WCAG 2.2.
 
 ### AI Career Profile Assistant
-An AI-powered application for reviewing and improving professional biographies.
+
+An AI-powered prototype for reviewing and improving professional biographies while preserving factual information.
+
+Focus: LLM integration, prompt engineering and professional development.
 
 ### AI Learning Assistants
-Educational AI applications supporting personalized learning and programming practice.
 
-### Turkish Baby Names
-A Turkish baby name discovery application.
+AI-powered educational applications supporting personalized learning, programming practice and academic development.
+
+Focus: Generative AI, education and Google AI Studio.
 
 ### Nature Impact Tracker
-A gamified application designed to encourage environmentally responsible behavior.
+
+A gamified application project designed to encourage environmentally responsible behavior.
+
+Focus: AI-powered classification, sustainability and gamification.
+
+### Turkish Baby Names
+
+A Turkish baby name discovery application.
+
+[View repository](https://github.com/purplecloudtr/bebekisimleri)
+
+## Accessibility & Inclusive Technology
+
+I am interested in developing digital products that are accessible to people with diverse needs.
+
+- WCAG 2.2 AA
+- NVDA Screen Reader Testing
+- Keyboard Accessibility
+- Accessible UI/UX
+- Inclusive Product Design
+- Automated Accessibility Testing
 
 ## Currently Learning
 
 - Retrieval-Augmented Generation (RAG)
 - LLM Engineering
 - Agentic AI
+- AI Automation
 - Python Programming
-- Data Structures & Algorithms
+- Data Structures and Algorithms
+
+## Education
+
+**Anadolu University**
+
+AI-Assisted Coding — Currently studying
+
+**Bachelor's Degree**
+
+Labour Economics and Industrial Relations
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=purplecloudtr&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub contribution statistics" width="85%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=purplecloudtr&layout=compact&theme=tokyonight&hide_border=true" alt="Programming languages used in GitHub repositories" width="85%"/>
+</p>
+
+[View my GitHub contributions](https://github.com/purplecloudtr#contribution-activity)
 
 ## Connect with Me
 
-[GitHub](https://github.com/purplecloudtr)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/purplecloudtr)
+
+<!-- Add LinkedIn profile link here -->
 
 ---
 
-*Technology should be accessible to everyone.*
+<p align="center">
+  <i>Technology should be accessible to everyone.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:123C8C,100:7040A2&height=100&section=footer" alt="" width="100%"/>
+</p>
